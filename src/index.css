@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+main {
+  @apply bg-cover bg-no-repeat bg-center bg-[url(./assets/wave-haikei.svg)]
+}
+
+.title-text {
+  @apply outline-none font-serif text-[#0A1F56] bg-transparent focus:ring-transparent placeholder-[#0A1F56]
+}
